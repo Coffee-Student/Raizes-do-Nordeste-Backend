@@ -1,0 +1,18 @@
+# 1. Ambiente Virtual
+venv/
+.venv/
+env/
+
+# 2. Cache de Compilação do Python e Pytest
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# 3. Configurações Pessoais do VS Code e IDEs
+.vscode/
+.idea/
+
+# 4. Logs de Execução e Arquivos Temporários
+*.log
