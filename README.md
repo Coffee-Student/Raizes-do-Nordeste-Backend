@@ -1,6 +1,6 @@
 # 🌵 Raízes do Nordeste — API Backend
 
-API RESTful desenvolvida em **Python** utilizando **FastAPI** e princípios de **Clean Architecture** (Arquitetura Limpa) para a gestão de franquias, estoque, pedidos e autenticação da rede **Raízes do Nordeste**.
+API RESTful desenvolvida em **Python** utilizando **FastAPI** e princípios de **Clean Architecture** para a gestão de franquias, estoque, pedidos e autenticação da rede **Raízes do Nordeste**.
 
 ---
 
@@ -14,8 +14,8 @@ O **Raízes do Nordeste** é uma solução backend desenvolvida para atender às
 
 O projeto segue rigorosamente a **Clean Architecture**, garantindo desacoplamento, facilidade de manutenção e testabilidade. O código está organizado nas seguintes camadas:
 
-- `src/domain/`: Núcleo do sistema com Entidades de negócio, Enumeradores e Interfaces (Contratos).
-- `src/application/`: Casos de Uso (*Use Cases*) e DTOs com as regras de negócio da aplicação.
+- `src/domain/`: Núcleo do sistema com Entidades de negócio, Enumeradores e Interfaces.
+- `src/application/`: Casos de Uso e DTOs com as regras de negócio da aplicação.
 - `src/infrastructure/`: Implementação dos repositórios em memória, logs e mock de pagamento.
 - `src/api/`: Controladores HTTP (FastAPI), rotas, validações de esquema e middlewares.
 - `tests/`: Suíte de testes unitários e de integração automatizados com **Pytest**.
